@@ -1,0 +1,29 @@
+Experiment,Setting,Model,CV recall,CV F1
+Scaling,no scaling,KNN,0.449,0.54
+Scaling,MinMaxScaler,KNN,0.586,0.676
+Scaling,StandardScaler,KNN,0.604,0.702
+Scaling,no scaling,Logistic Regression,0.697,0.763
+Scaling,MinMaxScaler,Logistic Regression,0.689,0.773
+Scaling,StandardScaler,Logistic Regression,0.717,0.778
+KNN neighbours,best k = 5,KNN,0.604,0.702
+Encoding,codes as numbers,Logistic Regression,0.717,0.778
+Encoding,label encoding,Logistic Regression,0.72,0.781
+Encoding,one-hot,Logistic Regression,0.736,0.788
+Encoding,codes as numbers,Random Forest,0.714,0.781
+Encoding,label encoding,Random Forest,0.712,0.779
+Encoding,one-hot,Random Forest,0.687,0.769
+Imbalance,none,Logistic Regression,0.717,0.778
+Imbalance,SMOTE,Logistic Regression,0.805,0.786
+Imbalance,Tomek Links,Logistic Regression,0.737,0.787
+Imbalance,none,Random Forest,0.714,0.781
+Imbalance,SMOTE,Random Forest,0.761,0.791
+Imbalance,Tomek Links,Random Forest,0.729,0.781
+Feature engineering,original 36 features,Random Forest,0.714,0.781
+Feature engineering,+ 4 new features,Random Forest,0.723,0.783
+Feature selection,all 36 features,Logistic Regression,0.717,0.778
+Feature selection,top 10 by correlation,Logistic Regression,0.685,0.742
+Feature selection,all 36 features,Random Forest,0.714,0.781
+Feature selection,top 10 by correlation,Random Forest,0.697,0.748
+Feature timing (RQ2),enrol_only,Random Forest,0.467,0.573
+Feature timing (RQ2),sem1,Random Forest,0.668,0.741
+Feature timing (RQ2),full,Random Forest,0.714,0.781
