@@ -1,4 +1,3 @@
-***Student Prediction Model***
 # Predicting Student Dropout (CMP6202 Coursework)
 
 A machine learning project that predicts whether a university student will drop out, so that the university can step in early with support.
